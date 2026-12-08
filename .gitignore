@@ -1,0 +1,10 @@
+# Fichiers temporaires Terraform
+.terraform/
+
+# Fichiers d'état Terraform
+*.tfstate
+*.tfstate.*
+
+# Fichiers de plan
+*.tfplan
+crash.log
